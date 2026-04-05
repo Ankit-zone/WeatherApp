@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherWise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>WeatherWise</h2>
+
+        <div class="status">
+            <p>Status</p>
+            <div class="danger" id="status">Loading...</div>
+        </div>
+
+        <div class="location">
+            <input type="text" id="city" placeholder="Enter city">
+            <button id="searchBtn">Search</button>
+        </div>
+    </div>
+
+    <div class="main">
+
+        <div class="top">
+            <h3 id="location">City</h3>
+            <button class="download">Download App</button>
+        </div>
+
+        <div class="weather-info">
+            <h1 id="temp">--°</h1>
+            <p id="condition">Loading...</p>
+        </div>
+
+        <div class="forecast" id="forecast"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

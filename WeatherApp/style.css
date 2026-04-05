@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url('https://images.unsplash.com/photo-1501973801540-537f08ccae7b') no-repeat center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    height: 85vh;
+    display: flex;
+    backdrop-filter: blur(20px);
+    background: rgba(0,0,0,0.4);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 25%;
+    padding: 20px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+}
+
+.status {
+    margin-bottom: 20px;
+}
+
+.danger {
+    background: linear-gradient(to right, #00c6ff, #ff7e5f);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.location input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+.location button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Main */
+.main {
+    width: 75%;
+    padding: 30px;
+    color: white;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.download {
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+}
+
+.weather-info h1 {
+    font-size: 80px;
+    margin: 20px 0;
+}
+
+.forecast {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    padding: 15px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.15);
+    text-align: center;
+}
